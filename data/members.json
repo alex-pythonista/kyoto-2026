@@ -1,0 +1,41 @@
+{
+  "members": [
+    {
+      "id": "deepak",
+      "name": "Deepak",
+      "joke": "Bro was smiling when I said I met a cute Filipina at the party, that smile was fishy. Also, bro has nice glutes. 🍑"
+    },
+    {
+      "id": "aleena",
+      "name": "Aleena",
+      "joke": "Bro is the Sid from Ice age.",
+      "image": "/sid.jpg"
+    },
+    {
+      "id": "parvathy",
+      "name": "Parvathy",
+      "joke": "Bro forgot to bring Sushmita Sen's autographs for Alex."
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "joke": "Bro is visiting Osake, Kyobe, and taking a fake boyfriend to church."
+    },
+    {
+      "id": "ashwin",
+      "name": "Ashwin",
+      "joke": "Bro said, remember Kyoto is not that far, but didn't invite other bros when Dani Danial was in Town."
+    },
+    {
+      "id": "alex",
+      "name": "Alex",
+      "joke": "Bro's friends are friends with beautiful ladies, yet bro is single. How come? What does it says about bro's friends?"
+    },
+    {
+      "id": "yuki",
+      "name": "Yuki",
+      "joke": "I will be remembering you while visiting Kyoto."
+    }
+  ]
+}
+

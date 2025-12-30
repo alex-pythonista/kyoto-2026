@@ -1,0 +1,197 @@
+{
+  "schedule": [
+    {
+      "date": "2025-12-30",
+      "activities": [
+        {
+          "time": "19:30",
+          "endTime": "23:00",
+          "location": "Bus from Shinkai to Yonago Station",
+          "description": "Take bus from Shinkai to Yonago Station"
+        },
+        {
+          "time": "23:00",
+          "endTime": "23:59",
+          "location": "Yonago Station",
+          "description": "Bus from Yonago Station to OCAT"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "activities": [
+        {
+          "time": "00:00",
+          "endTime": "04:30",
+          "location": "Bus to OCAT",
+          "description": "Traveling to OCAT"
+        },
+        {
+          "time": "04:30",
+          "endTime": "11:00",
+          "location": "OCAT to Kyoto",
+          "description": "Train from OCAT to Kyoto, then to Ashwin's place"
+        },
+        {
+          "time": "11:00",
+          "endTime": "14:00",
+          "location": "Thilaga",
+          "description": "Brunch at Thilaga"
+        },
+        {
+          "time": "14:00",
+          "endTime": "19:00",
+          "location": "Teams Lab",
+          "description": "Teams Lab"
+        },
+        {
+          "time": "19:00",
+          "endTime": "23:59",
+          "location": "New Year Party",
+          "description": "Find a party place to celebrate New Year"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-01",
+      "activities": [
+        {
+          "time": "08:30",
+          "endTime": "09:30",
+          "location": "🚆 Travel to Nara",
+          "description": "Train journey from Kyoto to Nara"
+        },
+        {
+          "time": "09:30",
+          "endTime": "11:00",
+          "location": "🦌 Nara Park + Deer",
+          "description": "Feed and interact with the friendly deer at Nara Park"
+        },
+        {
+          "time": "11:00",
+          "endTime": "12:15",
+          "location": "🛕 Todai-ji Temple",
+          "description": "Visit the Great Buddha Hall, see the giant bronze Buddha statue, check out Nandaimon Gate, and explore temple grounds"
+        },
+        {
+          "time": "12:15",
+          "endTime": "13:15",
+          "location": "🍴 Lunch",
+          "description": "Lunch break in Nara"
+        },
+        {
+          "time": "13:15",
+          "endTime": "14:45",
+          "location": "🏯 Kasuga Taisha Shrine",
+          "description": "Walk to Kasuga Taisha, stroll the stone lantern path, visit Manyo Botanical Garden (optional)"
+        },
+        {
+          "time": "14:45",
+          "endTime": "15:15",
+          "location": "🍡 Snack & Mochi Show",
+          "description": "Visit Nakatanidou mochi shop for fresh pounding demo + yomogi mochi"
+        },
+        {
+          "time": "15:15",
+          "endTime": "23:59",
+          "location": "🚶 Naramachi Old Town",
+          "description": "Stroll Naramachi merchant district - craft shops, small museums, street snacks & sweets"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-02",
+      "activities": [
+        {
+          "time": "07:30",
+          "endTime": "09:30",
+          "location": "🚆 Travel to Kobe",
+          "description": "Train journey from Kyoto to Kobe Outlet"
+        },
+        {
+          "time": "09:30",
+          "endTime": "13:00",
+          "location": "🛍️ Kobe Outlet + Lunch",
+          "description": "Shopping at Kobe Outlet and lunch break"
+        },
+        {
+          "time": "14:15",
+          "endTime": "15:15",
+          "location": "🏘️ Kitano Ijinkan-gai",
+          "description": "Explore the historic foreign residences district"
+        },
+        {
+          "time": "15:15",
+          "endTime": "16:30",
+          "location": "🌿 Nunobiki Herb Garden 🚡",
+          "description": "Ride the ropeway and visit the beautiful herb garden"
+        },
+        {
+          "time": "17:00",
+          "endTime": "18:15",
+          "location": "🌅 Kobe Harborland",
+          "description": "Stroll along the waterfront and enjoy the harbor views"
+        },
+        {
+          "time": "18:30",
+          "endTime": "23:59",
+          "location": "🌃 Nankinmachi (Chinatown)",
+          "description": "Explore Kobe's vibrant Chinatown, dinner and evening activities"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-03",
+      "activities": [
+        {
+          "time": "06:00",
+          "endTime": "10:30",
+          "location": "🏮 Gion District",
+          "description": "Early morning stroll through the historic Gion geisha district"
+        },
+        {
+          "time": "10:30",
+          "endTime": "12:30",
+          "location": "⛩️ Kiyomizu-dera",
+          "description": "Visit the famous wooden temple with stunning views (♦️ lunch ticket at 10:30)"
+        },
+        {
+          "time": "12:30",
+          "endTime": "14:00",
+          "location": "🍱 Lunch",
+          "description": "Lunch break"
+        },
+        {
+          "time": "14:00",
+          "endTime": "16:00",
+          "location": "✨ Kinkaku-ji (Golden Pavilion)",
+          "description": "Visit the iconic golden temple and its beautiful gardens"
+        },
+        {
+          "time": "16:00",
+          "endTime": "22:50",
+          "location": "🪨 Ryoan-ji Temple",
+          "description": "Experience the famous Zen rock garden and peaceful temple grounds"
+        },
+        {
+          "time": "22:50",
+          "endTime": "23:59",
+          "location": "🚌 OCAT Bus Terminal",
+          "description": "Departure - Night bus from OCAT to Yonago (10:50 PM)"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-04",
+      "activities": [
+        {
+          "time": "00:00",
+          "endTime": "23:59",
+          "location": "To be planned",
+          "description": "Add your activities for this day"
+        }
+      ]
+    }
+  ]
+}
+
