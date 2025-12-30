@@ -11,6 +11,7 @@ export default function NameDialog({ onMemberSelected }: NameDialogProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [name, setName] = useState('');
   const [error, setError] = useState('');
+  const [showBugReport, setShowBugReport] = useState(false);
 
   useEffect(() => {
     // Check if member is already stored
@@ -30,6 +31,7 @@ export default function NameDialog({ onMemberSelected }: NameDialogProps) {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
+    setShowBugReport(false);
 
     if (!name.trim()) {
       setError('Please enter your name');
@@ -39,7 +41,8 @@ export default function NameDialog({ onMemberSelected }: NameDialogProps) {
     const member = matchMember(name);
     
     if (!member) {
-      setError('Name not recognized. Try: Deepak, Aleena, Parvathy, Anna, Ashwin, or Alex');
+      setError('Name not recognized. Try: Deepak, Aleena, Parvathy, Anna, Ashwin, Alex, or Yuki');
+      setShowBugReport(true);
       return;
     }
 
@@ -47,6 +50,11 @@ export default function NameDialog({ onMemberSelected }: NameDialogProps) {
     localStorage.setItem('kyoto-member', JSON.stringify(member));
     setIsOpen(false);
     onMemberSelected(member);
+  };
+
+  const handleBugReport = () => {
+    setError('Who died and made you the QA? 💀');
+    setShowBugReport(false);
   };
 
   if (!isOpen) return null;
@@ -84,6 +92,16 @@ export default function NameDialog({ onMemberSelected }: NameDialogProps) {
           >
             Continue
           </button>
+
+          {showBugReport && (
+            <button
+              type="button"
+              onClick={handleBugReport}
+              className="w-full py-3 px-6 mt-2 bg-red-600 dark:bg-red-700 text-white rounded-xl font-semibold text-lg hover:bg-red-700 dark:hover:bg-red-800 transition-colors"
+            >
+              🐛 Report a Bug
+            </button>
+          )}
         </form>
       </div>
     </div>
